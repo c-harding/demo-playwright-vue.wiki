@@ -1,1 +1,0 @@
-The slides should be here. Please let me know (e.g. by GitHub issue) if they are not.
